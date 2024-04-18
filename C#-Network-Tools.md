@@ -31,3 +31,6 @@ https://github.com/jacking75/SuperSocketLite
   * https://github.com/jacking75/SuperSocketLite/tree/master/Tutorials/ChatServer
 * SuperSocket 1.6 버전에서 위 ChatClient, ChatServer 생성 테스트
   * .net framework로 해야 하며 UI가 필요하면 winform으로
+* 최종적으로 아래와 같은 구조를 감안
+![image](https://github.com/k3t7le/LEARNING/assets/61860152/16716983-b925-426a-8a08-76476b0bef00)
+
