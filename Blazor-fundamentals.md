@@ -11,3 +11,8 @@
 | **배포 파일 크기**      | 배포 파일이 상대적으로 큼                                           | 배포 파일 크기가 작음                                   |
 | **브라우저 호환성**     | 웹어셈블리를 지원하는 브라우저에서만 실행 가능                      | 대부분의 브라우저에서 호환 가능                         |
 | **사용 사례**           | 클라이언트 상에서 연산이 필요한 앱, 오프라인 앱                       | 실시간 데이터 동기화가 필요한 엔터프라이즈 앱           |
+
+![image](https://github.com/user-attachments/assets/c0b7435b-1fc8-4964-bee7-1c7a61664b6f)
+
+
+![image](https://github.com/user-attachments/assets/8a3bd92c-58ec-454b-9172-d57cd196e68f)
